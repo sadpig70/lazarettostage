@@ -1,0 +1,221 @@
+{
+  "boundary": {
+    "cross_model_certified": false,
+    "production_promotion_required": true,
+    "source_artifact": ".sa-evx/rounds/SA-EVX-20260611-001/final_integrated_idea.md",
+    "source_candidate": "LazarettoStage",
+    "source_round": "SA-EVX-20260611-001",
+    "validation_level": "standalone_single_runtime_materialization"
+  },
+  "ecosystem": {
+    "adjacent_habitats": [
+      {
+        "coupling": 0.76,
+        "name": "drainage stream",
+        "protected": true
+      },
+      {
+        "coupling": 0.52,
+        "name": "pollinator hedge",
+        "protected": false
+      },
+      {
+        "coupling": 0.44,
+        "name": "neighbor seed plot",
+        "protected": false
+      }
+    ],
+    "baseline_biodiversity_sensitivity": 0.68,
+    "containment_confidence": 0.63,
+    "dispersal_vectors": [
+      {
+        "name": "seasonal runoff",
+        "strength": 0.68
+      },
+      {
+        "name": "pollinator drift",
+        "strength": 0.43
+      },
+      {
+        "name": "equipment carryover",
+        "strength": 0.31
+      }
+    ],
+    "seasonal_amplifier": 0.24,
+    "site_id": "wetland-buffer-7",
+    "stakeholder_review_interval_days": 14
+  },
+  "organism": {
+    "containment_controls": [
+      "auxotrophy",
+      "temperature_limited_promoter",
+      "seed_lot_serialization"
+    ],
+    "intended_scale_hectares": 4.5,
+    "monitoring_methods": [
+      {
+        "lag_days": 2,
+        "name": "edna qPCR",
+        "sensitivity": 0.86
+      },
+      {
+        "lag_days": 5,
+        "name": "sentinel plot phenotyping",
+        "sensitivity": 0.72
+      },
+      {
+        "lag_days": 7,
+        "name": "soil microbiome panel",
+        "sensitivity": 0.78
+      }
+    ],
+    "organism_id": "LS-NFIX-14",
+    "release_site": "riparian test plot north",
+    "traits": [
+      {
+        "ecological_novelty": 0.58,
+        "horizontal_transfer": 0.18,
+        "mobility": 0.32,
+        "name": "nitrogen fixation boost",
+        "persistence": 0.62,
+        "reversibility": 0.42
+      },
+      {
+        "ecological_novelty": 0.44,
+        "horizontal_transfer": 0.12,
+        "mobility": 0.24,
+        "name": "drought stress tolerance",
+        "persistence": 0.54,
+        "reversibility": 0.52
+      }
+    ]
+  },
+  "risk_profile": {
+    "containment_gap": 0.37,
+    "ecosystem_pressure": 0.7068,
+    "release_risk": 0.4885,
+    "reversibility": 0.47,
+    "risk_band": "watched_lazaretto",
+    "trait_pressure": 0.3495
+  },
+  "stages": [
+    {
+      "duration_days": 28,
+      "escalation_conditions": [
+        "advance from bench_lazaretto only after all gate conditions pass",
+        "independent reviewer signs the release-observation packet"
+      ],
+      "gate_conditions": [
+        "bench_lazaretto detection remains within tier boundary for two review windows",
+        "no protected-habitat signal above baseline variance",
+        "no unexpected persistence trend across consecutive samples",
+        "stakeholder review completed every 14 days"
+      ],
+      "monitoring_intensity": "bench_lazaretto: cadence eDNA + biweekly visual/ecology review",
+      "rollback_triggers": [
+        "confirmed marker outside approved release boundary",
+        "persistence trend increases across two consecutive sampling windows",
+        "horizontal-transfer sentinel crosses alert threshold"
+      ],
+      "sampling_cadence_days": 1,
+      "tier": "bench_lazaretto"
+    },
+    {
+      "duration_days": 48,
+      "escalation_conditions": [
+        "advance from micro_plot only after all gate conditions pass",
+        "independent reviewer signs the release-observation packet"
+      ],
+      "gate_conditions": [
+        "micro_plot detection remains within tier boundary for two review windows",
+        "no protected-habitat signal above baseline variance",
+        "no unexpected persistence trend across consecutive samples",
+        "stakeholder review completed every 14 days"
+      ],
+      "monitoring_intensity": "micro_plot: cadence eDNA + biweekly visual/ecology review",
+      "rollback_triggers": [
+        "confirmed marker outside approved release boundary",
+        "persistence trend increases across two consecutive sampling windows",
+        "horizontal-transfer sentinel crosses alert threshold"
+      ],
+      "sampling_cadence_days": 2,
+      "tier": "micro_plot"
+    },
+    {
+      "duration_days": 80,
+      "escalation_conditions": [
+        "advance from buffered_plot only after all gate conditions pass",
+        "independent reviewer signs the release-observation packet"
+      ],
+      "gate_conditions": [
+        "buffered_plot detection remains within tier boundary for two review windows",
+        "no protected-habitat signal above baseline variance",
+        "no unexpected persistence trend across consecutive samples",
+        "stakeholder review completed every 14 days"
+      ],
+      "monitoring_intensity": "buffered_plot: cadence eDNA + biweekly visual/ecology review",
+      "rollback_triggers": [
+        "confirmed marker outside approved release boundary",
+        "persistence trend increases across two consecutive sampling windows",
+        "horizontal-transfer sentinel crosses alert threshold"
+      ],
+      "sampling_cadence_days": 3,
+      "tier": "buffered_plot"
+    },
+    {
+      "duration_days": 144,
+      "escalation_conditions": [
+        "advance from open_pilot only after all gate conditions pass",
+        "independent reviewer signs the release-observation packet"
+      ],
+      "gate_conditions": [
+        "open_pilot detection remains within tier boundary for two review windows",
+        "no protected-habitat signal above baseline variance",
+        "no unexpected persistence trend across consecutive samples",
+        "stakeholder review completed every 14 days"
+      ],
+      "monitoring_intensity": "open_pilot: cadence eDNA + biweekly visual/ecology review",
+      "rollback_triggers": [
+        "confirmed marker outside approved release boundary",
+        "persistence trend increases across two consecutive sampling windows",
+        "horizontal-transfer sentinel crosses alert threshold",
+        "protected habitat receives any confirmed organism-specific signal"
+      ],
+      "sampling_cadence_days": 5,
+      "tier": "open_pilot"
+    },
+    {
+      "duration_days": 240,
+      "escalation_conditions": [
+        "advance from monitored_release only after all gate conditions pass",
+        "independent reviewer signs the release-observation packet"
+      ],
+      "gate_conditions": [
+        "monitored_release detection remains within tier boundary for two review windows",
+        "no protected-habitat signal above baseline variance",
+        "no unexpected persistence trend across consecutive samples",
+        "stakeholder review completed every 14 days"
+      ],
+      "monitoring_intensity": "monitored_release: cadence eDNA + biweekly visual/ecology review",
+      "rollback_triggers": [
+        "confirmed marker outside approved release boundary",
+        "persistence trend increases across two consecutive sampling windows",
+        "horizontal-transfer sentinel crosses alert threshold",
+        "protected habitat receives any confirmed organism-specific signal"
+      ],
+      "sampling_cadence_days": 6,
+      "tier": "monitored_release"
+    }
+  ],
+  "summary": {
+    "cross_model_certified": false,
+    "final_tier": "monitored_release",
+    "first_tier": "bench_lazaretto",
+    "organism_id": "LS-NFIX-14",
+    "release_risk": 0.4885,
+    "risk_band": "watched_lazaretto",
+    "site_id": "wetland-buffer-7",
+    "stage_count": 5,
+    "total_duration_days": 540
+  }
+}

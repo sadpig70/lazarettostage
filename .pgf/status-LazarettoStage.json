@@ -1,0 +1,18 @@
+{
+  "project": "LazarettoStage",
+  "source_round": "SA-EVX-20260611-001",
+  "source_candidate": "LazarettoStage",
+  "cross_model_certified": false,
+  "status": "verified",
+  "summary": {
+    "done": 8,
+    "total": 8
+  },
+  "verify": {
+    "acceptance": "pass: bounded risk profile, protected habitat risk increase, staged schedule, deterministic CLI",
+    "quality": "pass: 7 pytest tests, SVG XML parse, CLI smoke examples generated",
+    "architecture": "pass: stdlib-only src layout with frozen dataclass models and separated planning/reporting"
+  },
+  "review_iterations": 1,
+  "unresolved_issues": []
+}

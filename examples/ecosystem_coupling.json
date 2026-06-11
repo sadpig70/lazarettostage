@@ -1,0 +1,38 @@
+{
+  "adjacent_habitats": [
+    {
+      "coupling": 0.76,
+      "name": "drainage stream",
+      "protected": true
+    },
+    {
+      "coupling": 0.52,
+      "name": "pollinator hedge",
+      "protected": false
+    },
+    {
+      "coupling": 0.44,
+      "name": "neighbor seed plot",
+      "protected": false
+    }
+  ],
+  "baseline_biodiversity_sensitivity": 0.68,
+  "containment_confidence": 0.63,
+  "dispersal_vectors": [
+    {
+      "name": "seasonal runoff",
+      "strength": 0.68
+    },
+    {
+      "name": "pollinator drift",
+      "strength": 0.43
+    },
+    {
+      "name": "equipment carryover",
+      "strength": 0.31
+    }
+  ],
+  "seasonal_amplifier": 0.24,
+  "site_id": "wetland-buffer-7",
+  "stakeholder_review_interval_days": 14
+}

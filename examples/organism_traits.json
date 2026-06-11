@@ -1,0 +1,45 @@
+{
+  "containment_controls": [
+    "auxotrophy",
+    "temperature_limited_promoter",
+    "seed_lot_serialization"
+  ],
+  "intended_scale_hectares": 4.5,
+  "monitoring_methods": [
+    {
+      "lag_days": 2,
+      "name": "edna qPCR",
+      "sensitivity": 0.86
+    },
+    {
+      "lag_days": 5,
+      "name": "sentinel plot phenotyping",
+      "sensitivity": 0.72
+    },
+    {
+      "lag_days": 7,
+      "name": "soil microbiome panel",
+      "sensitivity": 0.78
+    }
+  ],
+  "organism_id": "LS-NFIX-14",
+  "release_site": "riparian test plot north",
+  "traits": [
+    {
+      "ecological_novelty": 0.58,
+      "horizontal_transfer": 0.18,
+      "mobility": 0.32,
+      "name": "nitrogen fixation boost",
+      "persistence": 0.62,
+      "reversibility": 0.42
+    },
+    {
+      "ecological_novelty": 0.44,
+      "horizontal_transfer": 0.12,
+      "mobility": 0.24,
+      "name": "drought stress tolerance",
+      "persistence": 0.54,
+      "reversibility": 0.52
+    }
+  ]
+}

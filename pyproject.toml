@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lazarettostage"
+version = "0.1.0"
+description = "LazarettoStage: staged quarantine and release-observation planner for engineered organisms."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "IdeaFirst" }]
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["synthetic-biology", "biosafety", "quarantine-staging", "engineered-organisms", "ecological-monitoring", "edna", "release-planning", "risk-scheduling", "python"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/sadpig70/lazarettostage"
+Repository = "https://github.com/sadpig70/lazarettostage"
+Issues = "https://github.com/sadpig70/lazarettostage/issues"
+
+[project.scripts]
+lazarettostage = "lazarettostage.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
